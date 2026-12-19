@@ -2,7 +2,7 @@
 
 # ADSYNTH: A MS-DOS AdLib FM Music Sequencer
 
-ADSYNTH is a AdLib9-channel FM music AdLib Sequencer for MS-DOS, designed for the YM3812 (OPL2) sound chip. It provides an environment for composing, editing, and exporting OPL2 music while supporting legacy AdLib file formats.
+ADSYNTH is a AdLib 9-channel FM music AdLib Sequencer for MS-DOS, designed for the YM3812 (OPL2) sound chip. It provides an environment for composing, editing, and exporting OPL2 music while supporting legacy AdLib file formats.
 
 ## Core Features
 
